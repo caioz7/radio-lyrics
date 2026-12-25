@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "radio-lyrics"
+version = "0.2.0"
+description = "Synced lyrics in the terminal for whatever is playing (internet radio, mpv, Spotify…) via Shazam + lrclib"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = ["shazamio>=0.6"]
+keywords = ["lyrics", "terminal", "tui", "shazam", "lrclib", "radio", "pipewire"]
+classifiers = [
+  "Environment :: Console",
+  "Operating System :: POSIX :: Linux",
+  "Topic :: Multimedia :: Sound/Audio",
+]
+
+[project.scripts]
+radio-lyrics = "radio_lyrics:cli"
+
+[tool.setuptools]
+py-modules = ["radio_lyrics"]
