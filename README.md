@@ -4,7 +4,9 @@
 
 Letra **sincronizada** no terminal do que está tocando: rádio online, mpv, Spotify, YouTube, qualquer coisa que saia na caixa de som.
 
-<!-- coloque aqui um GIF rodando ao lado do cava: ![demo](demo.gif) -->
+| Com o mpv | Com o Spotify |
+|:---:|:---:|
+| <img src="assets/demo-mpv.gif" alt="radio-lyrics acompanhando uma música tocada no mpv" width="400"> | <img src="assets/demo-spotify.gif" alt="radio-lyrics acompanhando uma música tocada no Spotify" width="400"> |
 
 ```
 ♪ The Trooper (1998 Remaster) — Iron Maiden 1:39/4:12
@@ -93,6 +95,10 @@ O reconhecimento usa a biblioteca [shazamio](https://github.com/shazamio/ShazamI
 ## 🇺🇸 English
 
 **Synced lyrics in your terminal for whatever is playing**, including **internet radio**, where player-based tools (like sptlrx) can't sync because the player only knows the stream time, not the song position.
+
+| With mpv | With Spotify |
+|:---:|:---:|
+| <img src="assets/demo-mpv.gif" alt="radio-lyrics following a song played in mpv" width="400"> | <img src="assets/demo-spotify.gif" alt="radio-lyrics following a song played in Spotify" width="400"> |
 
 How it works: it records 10s of system audio (PipeWire/PulseAudio monitor), identifies the song and the **offset inside the song** via Shazam, fetches synced lyrics from [lrclib.net](https://lrclib.net), and follows along, re-checking every 30s.
 
